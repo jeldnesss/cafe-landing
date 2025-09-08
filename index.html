@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>landing</title>
+    <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header__container">
+            <div class="header__logo">Зернышко</div>
+                <div class="header__navigation">
+                    <a href="#aboutUs" class="header__link"><p class="header__link-text">О нас</p></a>
+                    <a href="#menu" class="header__link"><p class="header__link-text">Меню</p></a>
+                    <a href="#rewiews" class="header__link"><p class="header__link-text">Отзывы</p></a>
+                    <a href="#findUs" class="header__link"><p class="header__link-text">Контакты</p></a>
+                    <button class="header__button">Связаться</button>
+                </div>
+
+        </div>
+    </header>
+    <section class="welcome">
+        <div class="welcome__container">
+            <h1 class="welcome__title">Добро пожаловать <br>в «Зернышко»</h1>
+            <h3 class="welcome__description">Ароматный кофе и уютная <br>атмосфера каждый день</h3>
+            <p class="welcome__text">Мы готовим кофе с душой и верим, что каждая чашка — это маленькое наслаждение, созданное для вас. 
+Мы предлагаем свежие зерна, уникальные авторские рецепты и заботу о природе. Наши бариста рады подарить вам вкус и уют, из-за которых захочется возвращаться снова и снова.</p>
+        </div>
+        <button class="welcome__button">Посмотреть меню</button>
+        <img class="welcome__img welcome__img-desk" src="./assets/welcome-desk.png" alt="">
+        <img class="welcome__img welcome__img-coffee" src="./assets/welcome-coffee.png" alt="">
+        <img class="welcome__img welcome__img-beans" src="./assets/Зерна.png" alt="">
+        <img class="welcome__img welcome__img-cookie" src="./assets/Печенье.png" alt="">
+        <img class="welcome__img welcome__img-sinnamon" src="./assets/Синабон.png" alt="">
+    </section>
+    <section id="aboutUs" class="about-us">
+        <h1 class="about-us__title">О нас</h1>
+        <div class="about-us__container">
+            <div class="about-us__card">
+                <img src="./assets/card-about1.jpg" alt="">
+                <div class="about-us__card-desc">
+                    <h3 class="about-us__card-name">История</h3>
+                    <p class="about-us__card-text">«Зернышко» — кофейня, которая родилась из любви к хорошему кофе и желания создать место уюта для каждого. 
+Открытая в 2020 году, кофейня быстро стала любимой как для ценителей кофе, так и для тех, кто просто ищет спокойное место для отдыха.</p>
+                </div>
+            </div>
+            <div class="about-us__card">
+                <img src="./assets/card-about-2.jpg" alt="">
+                <div class="about-us__card-desc">
+                    <h3 class="about-us__card-name">Философия</h3>
+                    <p class="about-us__card-text">Мы верим, что каждая чашка кофе — это особый момент. 
+Стремимся создать теплую дружелюбную атмосферу, где каждый гость чувствует себя как дома. 
+Наши бариста с заботой подходят к каждому заказу, создавая напитки с любовью и вниманием к деталям.</p>
+                </div>
+            </div>
+            <div class="about-us__card">
+                <img src="./assets/about-card3.jpg" alt="">
+                <div class="about-us__card-desc">
+                    <h3 class="about-us__card-name">Свежее зерно</h3>
+                    <p class="about-us__card-text">Мы используем только свежие зерна и экспериментируем с оригинальными рецептами, чтобы радовать гостей уникальными вкусами. 
+Наша команда сотрудничает с локальными обжарщиками, поддерживая высокое качество и разнообразие.</p>
+                </div>
+            </div>
+            <div class="about-us__card">
+                <img src="./assets/card-about-4.jpg" alt="">
+                <div class="about-us__card-desc">
+                    <h3 class="about-us__card-name">Забота о природе</h3>
+                    <p class="about-us__card-text">Мы стараемся уменьшить экологический след, используя биоразлагаемые стаканчики и предлагая скидки для тех, кто приходит со своей чашкой.
+Мы заботимся не только о клиентах, но и о планете.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="menu" class="menu">
+        <div class="menu__navigation">
+            <h1 class="menu__title">Меню</h1>
+            <div class="menu__nav-btns">
+                <button id="menuBtnCoffee" class="menu__button">Кофе</button>
+                <button id="menuBtnDeserts" class="menu__button">Десерты</button>
+                <button id="menuBtnFood" class="menu__button">Закуски</button>
+            </div>
+        </div>
+        <div class="menu__container-coffee"></div>
+        <div class="menu__container-deserts"></div>
+        <div class="menu__container-food"></div>
+    </section>
+    <section id="rewiews" class="rewiews">
+        <h1 class="rewiews__title">Отзывы</h1>
+        <div class="rewiews__container"></div>
+    </section>
+    <section id="findUs" class="find-us">
+        <h1 class="find-us__title">Как нас найти</h1>
+        <div class="find-us__container">
+            <div class="find-us__forms-wrapper">
+                <div class="find-us__contact-form">
+                    <h3 class="find-us__contact-title">Контакты</h3>
+                    <div class="find-us__contact-container">
+                        <div class="find-us__contact-line">
+                            <img src="./assets/phone.svg" alt="">
+                            <p class="find-us__contact-text">+7 (999) 999 99-99</p>
+                        </div>
+                        <div class="find-us__contact-line">
+                            <img src="./assets/email.svg" alt="">
+                            <p class="find-us__contact-text">zernyshko@mail.ru</p>
+                        </div>
+                        <div class="find-us__contact-line">
+                            <img src="./assets/location.svg" alt="">
+                            <p class="find-us__contact-text">СПб, Коржекова, 5</p>
+                        </div>
+                    </div>
+                </div>
+
+                <form action="" class="find-us__brone-form">
+                    <h3 class="find-us__brone-title">Бронирование</h3>
+                    <div class="input__wrapper">
+                        <input type="text" class="brone-input" placeholder="Ваше имя">
+                        <input type="text" class="brone-input" placeholder="Ваш номер телефона">
+                        <input type="text" class="brone-input" placeholder="Комментарий">
+                    </div>
+                    <button type="button" class="fund-us__brone-btn">Забронировать</button>
+                </form>
+            </div>
+            <div id="map" class="find-us__map"></div>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="footer__logo-container">
+            <div class="header__logo">Зернышко</div>
+            <p class="footer__text">© 2025 Все права защищены</p>
+        </div>
+        <div class="footer__nav-container">
+            <div class="footer__nav">
+                <a href="#aboutUs" class="header__link"><p class="footer__link-text">О нас</p></a>
+                <a href="#menu" class="header__link"><p class="footer__link-text">Меню</p></a>
+                <a href="#rewiews" class="header__link"><p class="footer__link-text">Отзывы</p></a>
+                <a href="#findUs" class="header__link"><p class="footer__link-text">Контакты</p></a>
+            </div>
+            <div class="footer__contact">
+                <img src="./assets/vk.svg" alt="">
+                <img src="./assets/inst.svg" alt="">
+            </div>
+        </div>
+    </footer>
+    <script src="https://api-maps.yandex.ru/2.1/?apikey=40aa4267-8991-4503-a568-2b8e08e34127&lang=ru_RU"></script>
+    <script src="./index.js"></script>
+</body>
+</html>
