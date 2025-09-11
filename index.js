@@ -261,6 +261,11 @@ function renderStars(rating) {
     }
     return starsHTML;
 }
+document.getElementById('scrollBtn').addEventListener('click', function() {
+  document.getElementById('menu').scrollIntoView({ behavior: "smooth" });
+});
+
+
 
 rewiews.forEach(rewiew => {
     const rewiewCard = document.createElement('div');
@@ -291,3 +296,13 @@ ymaps.ready(function () {
 
     map.geoObjects.add(placemark);
   });
+
+document.querySelector('.find-us__brone-form').addEventListener('submit', async function(e) {
+    e.preventDefault();
+    const formData = new FormData(this);
+
+    let response = await fetch("/booking", {
+        method: "POST",
+        body: formData
+    });
+})

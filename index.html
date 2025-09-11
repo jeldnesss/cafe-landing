@@ -7,7 +7,7 @@
     <link rel="stylesheet" href="./index.css">
 </head>
 <body>
-    <header class="header">
+    <header id="header" class="header">
         <div class="header__container">
             <div class="header__logo">Зернышко</div>
                 <div class="header__navigation">
@@ -15,7 +15,7 @@
                     <a href="#menu" class="header__link"><p class="header__link-text">Меню</p></a>
                     <a href="#rewiews" class="header__link"><p class="header__link-text">Отзывы</p></a>
                     <a href="#findUs" class="header__link"><p class="header__link-text">Контакты</p></a>
-                    <button class="header__button">Связаться</button>
+                    <a href="#findUs"><button class="header__button">Связаться</button></a>
                 </div>
 
         </div>
@@ -27,7 +27,7 @@
             <p class="welcome__text">Мы готовим кофе с душой и верим, что каждая чашка — это маленькое наслаждение, созданное для вас. 
 Мы предлагаем свежие зерна, уникальные авторские рецепты и заботу о природе. Наши бариста рады подарить вам вкус и уют, из-за которых захочется возвращаться снова и снова.</p>
         </div>
-        <button class="welcome__button">Посмотреть меню</button>
+        <button id="scrollBtn" class="welcome__button">Посмотреть меню</button>
         <img class="welcome__img welcome__img-desk" src="./assets/welcome-desk.png" alt="">
         <img class="welcome__img welcome__img-coffee" src="./assets/welcome-coffee.png" alt="">
         <img class="welcome__img welcome__img-beans" src="./assets/Зерна.png" alt="">
@@ -38,7 +38,7 @@
         <h1 class="about-us__title">О нас</h1>
         <div class="about-us__container">
             <div class="about-us__card">
-                <img src="./assets/card-about1.jpg" alt="">
+                <div class="img-wrapper"><img class="about-us__img" src="./assets/card-about1.jpg" alt=""></div>
                 <div class="about-us__card-desc">
                     <h3 class="about-us__card-name">История</h3>
                     <p class="about-us__card-text">«Зернышко» — кофейня, которая родилась из любви к хорошему кофе и желания создать место уюта для каждого. 
@@ -46,7 +46,9 @@
                 </div>
             </div>
             <div class="about-us__card">
-                <img src="./assets/card-about-2.jpg" alt="">
+                <div class="img-wrapper">
+                    <img class="about-us__img" src="./assets/card-about-2.jpg" alt="">
+                </div>
                 <div class="about-us__card-desc">
                     <h3 class="about-us__card-name">Философия</h3>
                     <p class="about-us__card-text">Мы верим, что каждая чашка кофе — это особый момент. 
@@ -55,7 +57,7 @@
                 </div>
             </div>
             <div class="about-us__card">
-                <img src="./assets/about-card3.jpg" alt="">
+                <div class="img-wrapper"><img class="about-us__img" src="./assets/about-card3.jpg" alt=""></div>
                 <div class="about-us__card-desc">
                     <h3 class="about-us__card-name">Свежее зерно</h3>
                     <p class="about-us__card-text">Мы используем только свежие зерна и экспериментируем с оригинальными рецептами, чтобы радовать гостей уникальными вкусами. 
@@ -63,7 +65,7 @@
                 </div>
             </div>
             <div class="about-us__card">
-                <img src="./assets/card-about-4.jpg" alt="">
+                <div class="img-wrapper"><img class="about-us__img" src="./assets/card-about-4.jpg" alt=""></div>
                 <div class="about-us__card-desc">
                     <h3 class="about-us__card-name">Забота о природе</h3>
                     <p class="about-us__card-text">Мы стараемся уменьшить экологический след, используя биоразлагаемые стаканчики и предлагая скидки для тех, кто приходит со своей чашкой.
@@ -111,14 +113,14 @@
                     </div>
                 </div>
 
-                <form action="" class="find-us__brone-form">
+                <form action="/booking" method="POST" class="find-us__brone-form">
                     <h3 class="find-us__brone-title">Бронирование</h3>
                     <div class="input__wrapper">
                         <input type="text" class="brone-input" placeholder="Ваше имя">
                         <input type="text" class="brone-input" placeholder="Ваш номер телефона">
                         <input type="text" class="brone-input" placeholder="Комментарий">
                     </div>
-                    <button type="button" class="fund-us__brone-btn">Забронировать</button>
+                    <button type="submit" class="fund-us__brone-btn">Забронировать</button>
                 </form>
             </div>
             <div id="map" class="find-us__map"></div>
@@ -137,8 +139,8 @@
                 <a href="#findUs" class="header__link"><p class="footer__link-text">Контакты</p></a>
             </div>
             <div class="footer__contact">
-                <img src="./assets/vk.svg" alt="">
-                <img src="./assets/inst.svg" alt="">
+                <a href="#!"><img src="./assets/vk.svg" alt=""></a>
+                <a href="#!"><img src="./assets/inst.svg" alt=""></a>
             </div>
         </div>
     </footer>

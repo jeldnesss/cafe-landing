@@ -8,6 +8,10 @@ body {
   background-color: #f6f5f4;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 p {
   font-weight: 400;
   font-size: 0.875rem;
@@ -209,6 +213,7 @@ input[type=text]::placeholder {
   display: flex;
   flex-direction: column;
   gap: 14px;
+  flex: 1;
 }
 
 .about-us__container {
@@ -218,6 +223,24 @@ input[type=text]::placeholder {
   -moz-column-gap: 32px;
        column-gap: 32px;
   row-gap: 32px;
+}
+
+.img-wrapper {
+  flex: 0 0 292px;
+  height: 292px;
+  overflow: hidden;
+}
+
+.about-us__img {
+  -o-object-fit: cover;
+     object-fit: cover;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.3s ease;
+}
+
+.about-us__img:hover {
+  transform: scale(1.5);
 }
 
 .menu {
